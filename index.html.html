@@ -1,557 +1,170 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chinemerem Nwaozuzu – Portfolio</title>
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+CCN.
+About
+Work
+Documents
+Skills
+Contact
+Available for Internships & Collaborations
+Chinemerem
+Caroline Nwaozuzu
+Strategic Communications  ·  AI-Enhanced Research  ·  Digital Content
+"I turn complex research into campaigns that move people —
+grounded in data, brought to life through story."
+🤖 ChatGPT · Claude · Gemini · Grok
+📱 Facebook & Instagram Ads
+🎬 InVideo · Canva
+📊 Research · SPSS · Data Viz
+✍️ Published Researcher
+View My Work
+📄 CV & Cover Letter
+Get In Touch
+About Me
+Research Meets Creativity
+I am a public health doctoral researcher who discovered that the most important part of any finding is how you communicate it. For the past seven years, I have been building the bridge between rigorous evidence and compelling storytelling.
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+In 2022, I started creating digital content and running social media campaigns for my own business — using AI tools, video production, and paid advertising to reach real audiences. I quickly realized this skillset was inseparable from my research work.
 
-  :root {
-    --navy:  #1B2A4A;
-    --gold:  #C9A84C;
-    --light: #F5F6F8;
-    --mid:   #6B7A99;
-    --text:  #2C2C2C;
-    --white: #FFFFFF;
-    --card-shadow: 0 4px 20px rgba(27,42,74,0.10);
-  }
+Today I run Researcher Life Academy, where I teach graduate students how to publish, present, and communicate their research — using the same AI tools and content strategy I apply in my own work.
 
-  html { scroll-behavior: smooth; }
-  body {
-    font-family: 'Montserrat', sans-serif;
-    color: var(--text);
-    background: #fff;
-    font-size: 10pt;
-    line-height: 1.7;
-  }
+I am drawn to environments where strategy, data, and creativity intersect — exactly the space Brunswick Group operates in.
 
-  /* ── NAV ── */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    background: var(--navy);
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 0 48px;
-    height: 56px;
-    box-shadow: 0 2px 16px rgba(0,0,0,0.25);
-  }
-  .nav-logo {
-    font-size: 11pt;
-    font-weight: 700;
-    color: #fff;
-    letter-spacing: 0.5px;
-  }
-  .nav-logo span { color: var(--gold); }
-  .nav-links { display: flex; gap: 28px; list-style: none; }
-  .nav-links a {
-    color: #a8b8d8;
-    text-decoration: none;
-    font-size: 8.5pt;
-    font-weight: 500;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    transition: color 0.2s;
-  }
-  .nav-links a:hover { color: var(--gold); }
+7+
+Years of Research & Communications Experience
+200+
+Graduate Students Trained in Research & Communication
+3
+Peer-Reviewed Publications as Lead/Contributing Author
+10K+
+Video Content Views Across Platforms
+Portfolio
+Selected Work
+A sample of projects across content creation, campaign management, research communication, and AI-enhanced workflows.
 
-  /* ── HERO ── */
-  .hero {
-    background: linear-gradient(135deg, var(--navy) 0%, #2a3f6a 60%, #1a2540 100%);
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 100px 32px 60px;
-    position: relative;
-    overflow: hidden;
-  }
-  .hero::before {
-    content: '';
-    position: absolute;
-    top: -100px; right: -100px;
-    width: 500px; height: 500px;
-    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
-    border-radius: 50%;
-  }
-  .hero::after {
-    content: '';
-    position: absolute;
-    bottom: -80px; left: -80px;
-    width: 400px; height: 400px;
-    background: radial-gradient(circle, rgba(201,168,76,0.08) 0%, transparent 70%);
-    border-radius: 50%;
-  }
-  .hero-inner { position: relative; z-index: 1; max-width: 700px; }
-  .hero-badge {
-    display: inline-block;
-    background: rgba(201,168,76,0.15);
-    border: 1px solid rgba(201,168,76,0.4);
-    color: var(--gold);
-    font-size: 7.5pt;
-    font-weight: 600;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
-    padding: 6px 18px;
-    border-radius: 20px;
-    margin-bottom: 20px;
-  }
-  .hero h1 {
-    font-size: 36pt;
-    font-weight: 800;
-    color: #fff;
-    line-height: 1.1;
-    letter-spacing: -0.5px;
-    margin-bottom: 10px;
-  }
-  .hero h1 span { color: var(--gold); }
-  .hero-sub {
-    font-size: 12pt;
-    font-weight: 300;
-    color: #8898cc;
-    margin-bottom: 28px;
-  }
-  .hero-tagline {
-    font-size: 11pt;
-    color: #c0ccdd;
-    margin-bottom: 36px;
-    font-style: italic;
-    line-height: 1.8;
-  }
-  .hero-tags { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-bottom: 40px; }
-  .hero-tag {
-    background: rgba(255,255,255,0.06);
-    border: 1px solid rgba(255,255,255,0.15);
-    color: #d0d8ee;
-    font-size: 8pt;
-    padding: 6px 14px;
-    border-radius: 20px;
-  }
-  .cta-group { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
-  .btn {
-    display: inline-block;
-    padding: 12px 28px;
-    border-radius: 5px;
-    font-size: 9pt;
-    font-weight: 600;
-    text-decoration: none;
-    letter-spacing: 0.5px;
-    transition: all 0.2s;
-    cursor: pointer;
-    border: none;
-  }
-  .btn-primary { background: var(--gold); color: var(--navy); }
-  .btn-primary:hover { background: #e0bc58; }
-  .btn-outline { background: transparent; border: 2px solid rgba(255,255,255,0.3); color: #fff; }
-  .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+📌 Portfolio Builder Note: Replace each card below with actual screenshots, links, or PDF samples of your real work — social media posts, ad campaign results, workshop slides, infographics, videos, and publication covers. Tools like Canva, Carrd, or Notion can host your final live portfolio online for free.
+📱
+Social Media Campaign
+Instagram & Facebook Ad Campaign – Workshop Enrolment
+Designed and ran paid Meta ad campaigns to grow Researcher Life Academy enrolment by 250%. A/B tested creatives, copy, and audience segments via Ads Manager.
 
-  /* ── SECTIONS ── */
-  section { padding: 80px 48px; max-width: 1000px; margin: 0 auto; }
-  .section-label {
-    font-size: 7.5pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    color: var(--gold);
-    margin-bottom: 8px;
-  }
-  h2 {
-    font-size: 22pt;
-    font-weight: 800;
-    color: var(--navy);
-    margin-bottom: 10px;
-    line-height: 1.2;
-  }
-  .section-intro {
-    font-size: 10.5pt;
-    color: var(--mid);
-    max-width: 560px;
-    margin-bottom: 44px;
-    line-height: 1.8;
-  }
+Facebook Ads
+Instagram Ads
+Meta Business Suite
+Canva
+🎬
+Video Content Production
+Educational Short-Form Video Series
+Produced a series of 60-second educational videos using InVideo and AI-generated visuals, covering research methods and manuscript writing for graduate audiences. 10K+ cumulative views.
 
-  /* ── ABOUT ── */
-  #about { background: var(--light); max-width: none; padding: 80px 0; }
-  .about-inner { max-width: 1000px; margin: 0 auto; padding: 0 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
-  .about-text p { font-size: 10.5pt; color: var(--text); margin-bottom: 16px; line-height: 1.85; }
-  .about-stats { display: flex; flex-direction: column; gap: 16px; }
-  .stat-card {
-    background: #fff;
-    border-left: 4px solid var(--gold);
-    padding: 18px 20px;
-    border-radius: 0 6px 6px 0;
-    box-shadow: var(--card-shadow);
-  }
-  .stat-card .num { font-size: 22pt; font-weight: 800; color: var(--navy); line-height: 1; }
-  .stat-card .label { font-size: 8.5pt; color: var(--mid); margin-top: 3px; text-transform: uppercase; letter-spacing: 1px; }
+InVideo
+Instagram Reels
+AI Imagery
+Scriptwriting
+🤖
+AI-Enhanced Workflow
+AI-Powered Research Pipeline
+Integrated ChatGPT, Claude, SciSpace and Consensus into a structured research workflow that reduces literature review and synthesis time by 40% while maintaining academic rigour.
 
-  /* ── PORTFOLIO GRID ── */
-  .portfolio-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
-  .portfolio-card {
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: var(--card-shadow);
-    transition: transform 0.2s, box-shadow 0.2s;
-    background: #fff;
-    border: 1px solid #eaecf4;
-  }
-  .portfolio-card:hover { transform: translateY(-4px); box-shadow: 0 10px 36px rgba(27,42,74,0.16); }
-  .card-thumb {
-    height: 160px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 40px;
-  }
-  .card-body { padding: 20px; }
-  .card-category {
-    font-size: 7pt;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    color: var(--gold);
-    margin-bottom: 6px;
-  }
-  .card-body h3 { font-size: 11pt; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
-  .card-body p { font-size: 8.5pt; color: var(--mid); line-height: 1.7; margin-bottom: 14px; }
-  .card-tags { display: flex; flex-wrap: wrap; gap: 5px; }
-  .tag {
-    background: var(--light);
-    color: var(--navy);
-    font-size: 7.5pt;
-    font-weight: 500;
-    padding: 3px 8px;
-    border-radius: 3px;
-  }
+ChatGPT
+Claude AI
+SciSpace
+Consensus
+📊
+Data Storytelling
+Public Health Infographic Series
+Translated peer-reviewed findings on environmental health risks into a series of shareable infographics for non-specialist audiences using Canva and data visualisation principles.
 
-  /* ── SKILLS ── */
-  #skills { background: var(--navy); max-width: none; padding: 80px 0; }
-  #skills .section-label { color: rgba(201,168,76,0.8); }
-  #skills h2 { color: #fff; }
-  #skills .section-intro { color: #8898cc; }
-  .skills-inner { max-width: 1000px; margin: 0 auto; padding: 0 48px; }
-  .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 20px; }
-  .skill-card {
-    background: rgba(255,255,255,0.05);
-    border: 1px solid rgba(201,168,76,0.2);
-    border-radius: 8px;
-    padding: 24px 20px;
-  }
-  .skill-card .icon { font-size: 24px; margin-bottom: 10px; }
-  .skill-card h4 { font-size: 9pt; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
-  .skill-card ul { list-style: none; padding: 0; }
-  .skill-card ul li { font-size: 8.5pt; color: #c0ccdd; padding: 3px 0; border-bottom: 1px solid rgba(255,255,255,0.05); }
-  .skill-card ul li:last-child { border: none; }
+Canva Pro
+Data Visualization
+Visual Design
+Public Communication
+✍️
+Research Communication
+Peer-Reviewed Publications & Conference Presentation
+Published in Environmental Analysis, Health and Toxicology and Journal of Health and Pollution. Presented research at the 10th International Conference of the West African Society of Toxicology.
 
-  /* ── CONTACT ── */
-  .contact-band {
-    background: var(--gold);
-    text-align: center;
-    padding: 60px 48px;
-  }
-  .contact-band h2 { color: var(--navy); font-size: 22pt; margin-bottom: 12px; }
-  .contact-band p { color: rgba(27,42,74,0.75); font-size: 10.5pt; margin-bottom: 28px; max-width: 480px; margin-left: auto; margin-right: auto; }
-  .contact-band .btn-primary { background: var(--navy); color: #fff; }
-  .contact-links { display: flex; gap: 20px; justify-content: center; margin-top: 20px; }
-  .contact-links a { color: var(--navy); font-size: 8.5pt; font-weight: 600; text-decoration: none; opacity: 0.7; }
-  .contact-links a:hover { opacity: 1; }
+Academic Writing
+Springer Nature
+Conference Poster
+Research Dissemination
+🎯
+Behaviour Change Campaign
+School Health Campaign – 55% Reduction in Absenteeism
+Designed and executed a hand-washing behaviour change campaign for 200+ school children, resulting in a measurably verified 55% drop in sickness-related absenteeism.
 
-  /* ── FOOTER ── */
-  footer {
-    background: var(--navy);
-    text-align: center;
-    padding: 20px;
-    font-size: 8pt;
-    color: #6b7a99;
-  }
+Campaign Strategy
+IEC Materials
+Impact Measurement
+Audience Research
+Application Documents
+My CV & Cover Letter
+Access my full application documents for Brunswick Group below — tailored specifically for the Creative, Digital & Research internship.
 
-  /* ── PLACEHOLDER NOTE ── */
-  .placeholder-note {
-    background: rgba(201,168,76,0.12);
-    border: 1px dashed var(--gold);
-    border-radius: 6px;
-    padding: 16px 20px;
-    font-size: 8.5pt;
-    color: #7a6020;
-    margin-bottom: 24px;
-    line-height: 1.7;
-  }
-  .placeholder-note strong { color: var(--navy); }
-</style>
-</head>
-<body>
+📄
+Curriculum Vitae
+Full professional CV highlighting my AI-enhanced research workflows, digital content creation, social media campaign experience, and published research.
 
-<!-- NAV -->
-<nav>
-  <div class="nav-logo">CCN<span>.</span></div>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#portfolio">Work</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+Open CV →
+✉️
+Cover Letter
+Tailored cover letter for the Brunswick Group Americas Summer Internship — Creative, Digital & Research track.
 
-<!-- HERO -->
-<div class="hero">
-  <div class="hero-inner">
-    <div class="hero-badge">Available for Internships &amp; Collaborations</div>
-    <h1>Chinemerem<br><span>Caroline Nwaozuzu</span></h1>
-    <div class="hero-sub">Strategic Communications &nbsp;·&nbsp; AI-Enhanced Research &nbsp;·&nbsp; Digital Content</div>
-    <div class="hero-tagline">
-      "I turn complex research into campaigns that move people —<br>grounded in data, brought to life through story."
-    </div>
-    <div class="hero-tags">
-      <span class="hero-tag">🤖 ChatGPT · Claude · Gemini · Grok</span>
-      <span class="hero-tag">📱 Facebook &amp; Instagram Ads</span>
-      <span class="hero-tag">🎬 InVideo · Canva</span>
-      <span class="hero-tag">📊 Research · SPSS · Data Viz</span>
-      <span class="hero-tag">✍️ Published Researcher</span>
-    </div>
-    <div class="cta-group">
-      <a href="#portfolio" class="btn btn-primary">View My Work</a>
-      <a href="mailto:chinemeremnwaozuzu@gmail.com" class="btn btn-outline">Get In Touch</a>
-    </div>
-  </div>
-</div>
+Open Cover Letter →
+🔗
+Quick Links
+Connect with me directly or view my academic profile and research publications on ORCID.
 
-<!-- ABOUT -->
-<div id="about">
-  <div class="about-inner">
-    <div class="about-text">
-      <div class="section-label">About Me</div>
-      <h2>Research Meets Creativity</h2>
-      <p>I am a public health doctoral researcher who discovered that the most important part of any finding is how you communicate it. For the past seven years, I have been building the bridge between rigorous evidence and compelling storytelling.</p>
-      <p>In 2022, I started creating digital content and running social media campaigns for my own business — using AI tools, video production, and paid advertising to reach real audiences. I quickly realized this skillset was inseparable from my research work.</p>
-      <p>Today I run <strong>Researcher Life Academy</strong>, where I teach graduate students how to publish, present, and communicate their research — using the same AI tools and content strategy I apply in my own work.</p>
-      <p>I am drawn to environments where strategy, data, and creativity intersect — exactly the space Brunswick Group operates in.</p>
-    </div>
-    <div class="about-stats">
-      <div class="stat-card">
-        <div class="num">7+</div>
-        <div class="label">Years of Research & Communications Experience</div>
-      </div>
-      <div class="stat-card">
-        <div class="num">200+</div>
-        <div class="label">Graduate Students Trained in Research & Communication</div>
-      </div>
-      <div class="stat-card">
-        <div class="num">3</div>
-        <div class="label">Peer-Reviewed Publications as Lead/Contributing Author</div>
-      </div>
-      <div class="stat-card">
-        <div class="num">10K+</div>
-        <div class="label">Video Content Views Across Platforms</div>
-      </div>
-    </div>
-  </div>
-</div>
+LinkedIn ORCID
+Capabilities
+What I Work With
+A combination of AI tools, creative software, digital marketing platforms, and research methodologies.
 
-<!-- PORTFOLIO -->
-<section id="portfolio">
-  <div class="section-label">Portfolio</div>
-  <h2>Selected Work</h2>
-  <p class="section-intro">A sample of projects across content creation, campaign management, research communication, and AI-enhanced workflows.</p>
+🤖
+Generative AI
+ChatGPT (Advanced)
+Claude AI
+Gemini
+Grok
+SciSpace · Consensus
+🎨
+Creative & Design
+Canva Pro
+InVideo
+Microsoft PowerPoint
+Adobe Express
+AI Image Generation
+📱
+Digital Marketing
+Facebook Ads Manager
+Instagram Ads
+Meta Business Suite
+Social Media Analytics
+A/B Testing
+📊
+Research & Data
+SPSS (Advanced)
+Excel (Advanced)
+Survey Design
+Literature Reviews
+Data Visualization
+✍️
+Strategy & Writing
+Campaign Strategy
+Message Development
+Audience Analysis
+Manuscript Writing
+Peer Review
+🌐
+Platforms
+Instagram · Facebook
+LinkedIn
+Zoom · Microsoft Teams
+Google Workspace
+Slack · Asana
+Let's Work Together
+Open to internships, research collaborations, and communications projects. Based in Nigeria, available remotely worldwide.
 
-  <div class="placeholder-note">
-    <strong>📌 Portfolio Builder Note:</strong> Replace each card below with actual screenshots, links, or PDF samples of your real work — social media posts, ad campaign results, workshop slides, infographics, videos, and publication covers. Tools like <strong>Canva, Carrd, or Notion</strong> can host your final live portfolio online for free.
-  </div>
-
-  <div class="portfolio-grid">
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#1B2A4A,#2a3f6a);">📱</div>
-      <div class="card-body">
-        <div class="card-category">Social Media Campaign</div>
-        <h3>Instagram & Facebook Ad Campaign – Workshop Enrolment</h3>
-        <p>Designed and ran paid Meta ad campaigns to grow Researcher Life Academy enrolment by 250%. A/B tested creatives, copy, and audience segments via Ads Manager.</p>
-        <div class="card-tags">
-          <span class="tag">Facebook Ads</span>
-          <span class="tag">Instagram Ads</span>
-          <span class="tag">Meta Business Suite</span>
-          <span class="tag">Canva</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#C9A84C,#e0bc58);">🎬</div>
-      <div class="card-body">
-        <div class="card-category">Video Content Production</div>
-        <h3>Educational Short-Form Video Series</h3>
-        <p>Produced a series of 60-second educational videos using InVideo and AI-generated visuals, covering research methods and manuscript writing for graduate audiences. 10K+ cumulative views.</p>
-        <div class="card-tags">
-          <span class="tag">InVideo</span>
-          <span class="tag">Instagram Reels</span>
-          <span class="tag">AI Imagery</span>
-          <span class="tag">Scriptwriting</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#2e4a7a,#1B2A4A);">🤖</div>
-      <div class="card-body">
-        <div class="card-category">AI-Enhanced Workflow</div>
-        <h3>AI-Powered Research Pipeline</h3>
-        <p>Integrated ChatGPT, Claude, SciSpace and Consensus into a structured research workflow that reduces literature review and synthesis time by 40% while maintaining academic rigour.</p>
-        <div class="card-tags">
-          <span class="tag">ChatGPT</span>
-          <span class="tag">Claude AI</span>
-          <span class="tag">SciSpace</span>
-          <span class="tag">Consensus</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#3a5a3a,#2a4a2a);">📊</div>
-      <div class="card-body">
-        <div class="card-category">Data Storytelling</div>
-        <h3>Public Health Infographic Series</h3>
-        <p>Translated peer-reviewed findings on environmental health risks into a series of shareable infographics for non-specialist audiences using Canva and data visualisation principles.</p>
-        <div class="card-tags">
-          <span class="tag">Canva Pro</span>
-          <span class="tag">Data Visualization</span>
-          <span class="tag">Visual Design</span>
-          <span class="tag">Public Communication</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#5a2a4a,#3a1a2a);">✍️</div>
-      <div class="card-body">
-        <div class="card-category">Research Communication</div>
-        <h3>Peer-Reviewed Publications & Conference Presentation</h3>
-        <p>Published in Environmental Analysis, Health and Toxicology and Journal of Health and Pollution. Presented research at the 10th International Conference of the West African Society of Toxicology.</p>
-        <div class="card-tags">
-          <span class="tag">Academic Writing</span>
-          <span class="tag">Springer Nature</span>
-          <span class="tag">Conference Poster</span>
-          <span class="tag">Research Dissemination</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="portfolio-card">
-      <div class="card-thumb" style="background: linear-gradient(135deg,#4a3a1a,#3a2a10);">🎯</div>
-      <div class="card-body">
-        <div class="card-category">Behaviour Change Campaign</div>
-        <h3>School Health Campaign – 55% Reduction in Absenteeism</h3>
-        <p>Designed and executed a hand-washing behaviour change campaign for 200+ school children, resulting in a measurably verified 55% drop in sickness-related absenteeism.</p>
-        <div class="card-tags">
-          <span class="tag">Campaign Strategy</span>
-          <span class="tag">IEC Materials</span>
-          <span class="tag">Impact Measurement</span>
-          <span class="tag">Audience Research</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- SKILLS -->
-<div id="skills">
-  <div class="skills-inner">
-    <div class="section-label">Capabilities</div>
-    <h2 style="color:#fff;">What I Work With</h2>
-    <p class="section-intro">A combination of AI tools, creative software, digital marketing platforms, and research methodologies.</p>
-
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="icon">🤖</div>
-        <h4>Generative AI</h4>
-        <ul>
-          <li>ChatGPT (Advanced)</li>
-          <li>Claude AI</li>
-          <li>Gemini</li>
-          <li>Grok</li>
-          <li>SciSpace · Consensus</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="icon">🎨</div>
-        <h4>Creative & Design</h4>
-        <ul>
-          <li>Canva Pro</li>
-          <li>InVideo</li>
-          <li>Microsoft PowerPoint</li>
-          <li>Adobe Express</li>
-          <li>AI Image Generation</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="icon">📱</div>
-        <h4>Digital Marketing</h4>
-        <ul>
-          <li>Facebook Ads Manager</li>
-          <li>Instagram Ads</li>
-          <li>Meta Business Suite</li>
-          <li>Social Media Analytics</li>
-          <li>A/B Testing</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="icon">📊</div>
-        <h4>Research & Data</h4>
-        <ul>
-          <li>SPSS (Advanced)</li>
-          <li>Excel (Advanced)</li>
-          <li>Survey Design</li>
-          <li>Literature Reviews</li>
-          <li>Data Visualization</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="icon">✍️</div>
-        <h4>Strategy & Writing</h4>
-        <ul>
-          <li>Campaign Strategy</li>
-          <li>Message Development</li>
-          <li>Audience Analysis</li>
-          <li>Manuscript Writing</li>
-          <li>Peer Review</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <div class="icon">🌐</div>
-        <h4>Platforms</h4>
-        <ul>
-          <li>Instagram · Facebook</li>
-          <li>LinkedIn</li>
-          <li>Zoom · Microsoft Teams</li>
-          <li>Google Workspace</li>
-          <li>Slack · Asana</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- CONTACT -->
-<div id="contact" class="contact-band">
-  <h2>Let's Work Together</h2>
-  <p>Open to internships, research collaborations, and communications projects. Based in Nigeria, available remotely worldwide.</p>
-  <a href="mailto:chinemeremnwaozuzu@gmail.com" class="btn btn-primary">Send Me an Email</a>
-  <div class="contact-links">
-    <a href="https://www.linkedin.com/in/chinemeremnwaozuzu/">LinkedIn</a>
-    <a href="https://orcid.org/0000-0002-7532-0688">ORCID</a>
-    <a href="tel:+2348068781714">+234–8068781714</a>
-  </div>
-</div>
-
-<!-- FOOTER -->
-<footer>
-  © 2026 Chinemerem Caroline Nwaozuzu &nbsp;·&nbsp; Port Harcourt, Nigeria &nbsp;·&nbsp; Built with purpose.
-</footer>
-
-</body>
-</html>
+Send Me an Email
+LinkedIn
+ORCID
++234–8068781714
+© 2026 Chinemerem Caroline Nwaozuz
